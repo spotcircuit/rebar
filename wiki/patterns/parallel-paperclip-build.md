@@ -136,5 +136,3 @@ If you want a project to run hands-off, write a script that walks Phase 1 → 2 
 
 - [[tools/claude-skills-integration]] — sister integration (235 marketing skills via `alirezarezvani/claude-skills`)
 - [[patterns/design-md]] — DESIGN.md pattern that frontend reads before generating UI
-
-Source: established 2026-05-08 after iterating on Paperclip's executor model | Files: system/agents/rebar-{planner,frontend,backend,tester,reviewer}.yaml | Registry: system/paperclip.yaml

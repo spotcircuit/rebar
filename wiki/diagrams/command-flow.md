@@ -100,15 +100,6 @@ flowchart LR
 
 Two paths into the wiki: drop files in `raw/` and run `/wiki-ingest`, or capture conversation insights with `/wiki-file`. Both produce linked, indexed wiki pages. `/wiki-lint` keeps everything connected.
 
-## Related
-
-- [[diagrams/architecture]] -- system overview, four knowledge systems, close-loop harness
-- [[how-it-works/commands]] -- all commands in detail with descriptions and examples
-- [[how-it-works/self-learn-loop]] -- the loop that the Development Cycle diagram illustrates
-
----
-Source: Core framework documentation, derived from CLAUDE.md command descriptions.
-
 ## Feature Workflow (Detailed)
 
 ```mermaid
@@ -180,8 +171,9 @@ The GTM Agent sets the day's strategy. The Social Media Agent executes it. The O
 
 ## Related
 
-- [Architecture](architecture.md) -- system-level diagrams
-- [Commands](../how-it-works/commands.md) -- full command reference
-- [Paperclip](../tools/paperclip.md) -- agent setup
+- [[diagrams/architecture]] -- system overview, four knowledge systems, close-loop harness
+- [[how-it-works/commands]] -- all commands in detail with descriptions and examples
+- [[how-it-works/self-learn-loop]] -- the loop that the Development Cycle diagram illustrates
+- [[tools/paperclip]] -- agent setup
 
 Source: Core framework documentation, derived from CLAUDE.md command descriptions.
