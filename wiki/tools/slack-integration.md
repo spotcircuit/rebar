@@ -194,3 +194,4 @@ Source: MCP Slack server, Slack export API
 - [[tools/jira-integration|Jira Integration]] -- ticket context
 - [[tools/github-integration|GitHub Integration]] -- code context
 - [[tools/claude-desktop|Claude Desktop]] -- MCP server configuration
+- [[platform/teams-transcript-ingestion|Teams Transcript Ingestion]] -- Microsoft Teams transcript ingestion via Graph API; similar pipeline for async meeting capture

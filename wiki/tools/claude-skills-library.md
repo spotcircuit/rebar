@@ -50,3 +50,4 @@ Source: tools/claude-skills/tool.yaml + tools/claude-skills/expertise.yaml | Eva
 - [[tools/paperclip]] -- agent orchestration runs the blog-writer
 - [[platform/social-outreach-extensions]] -- social-content skill enhances engagement
 - [[patterns/ai-content-pipeline]] -- predecessor content approach before skills integration
+- [[decisions/session-2026-04-16|Session 2026-04-16]] -- decision log for initial claude-skills library adoption, blog-writer agent, and cross-post pipeline

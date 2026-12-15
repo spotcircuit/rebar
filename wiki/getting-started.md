@@ -227,3 +227,5 @@ Source: CLAUDE.md, wiki/README.md | Filed: 2026-04-15 | Updated: 2026-04-17
 - [[how-it-works/three-systems]] -- why the framework uses YAML + memory + skills + wiki
 - [[how-it-works/self-learn-loop]] -- per-observation validation; see architecture.md for the per-feature harness
 - [[how-it-works/paperclip-integration]] -- autonomous agent orchestration layer
+- [[patterns/rebar-onboarding-walkthrough|Rebar Onboarding Walkthrough]] -- step-by-step onboarding for new team members: four knowledge systems, day-to-day commands, close-loop harness
+- [[platform/windows-wsl-localhost-broken-mirrored-mode|Windows→WSL localhost Broken (Mirrored Mode)]] -- if localhost stops working in WSL mirrored mode, see this fix
