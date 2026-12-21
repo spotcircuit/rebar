@@ -163,8 +163,8 @@ Decided to use Redis over Memcached for deployment status caching.
 Source: #architecture-decisions, 2026-04-05, @sarah + @brian
 
 ## Related
-- [[demo-api-architecture]] -- uses this caching layer
-- [[aws-elasticache-setup]] -- configuration details
+- `demo-api-architecture` -- uses this caching layer
+- `aws-elasticache-setup` -- configuration details
 ```
 
 ## Channel Monitoring Patterns
