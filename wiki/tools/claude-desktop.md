@@ -57,7 +57,7 @@ Restart Claude Desktop after editing the config.
 In Claude Desktop, create a project and add this to the project instructions:
 
 ```
-Read wiki/index.md first for navigation. Follow [[wiki links]] to drill into topics.
+Read wiki/index.md first for navigation. Follow `[[wiki links]]` to drill into topics.
 Read system/paperclip.yaml for agent definitions.
 Read clients/{name}/expertise.yaml for project-specific context.
 ```
